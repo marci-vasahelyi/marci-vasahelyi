@@ -11,7 +11,7 @@ I'm a builder at heart. I like solving real problems with code, and I tend to no
 - Mornings 8–13 are my sharp window. Good time for deep work or harder conversations. I'm slower after lunch.
 - I work best in cafés or semi-public spaces with a bit of background noise. Total silence at home actually drains me.
 - I'm remote, so I can get a bit isolated by default. Feel free to pull me into things, and chatting about non-work stuff is welcome too.
-- I produce better work in two passes (messy first, then refined) than one rushed one, so a little breathing room goes a long way.
+- I produce better work in two passes (messy first, then refined)
 
 ## How to communicate with me
 
